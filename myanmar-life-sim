@@ -1,0 +1,45 @@
+
+=== မြန်မာ ဘဝစီးပွား ဂိမ်း — အဆင့် (၁) မှတ်စု ===
+
+1. Folder စီစဉ်ပုံ
+myanmar-life-sim/
+├── index.html
+├── package.json
+├── src/
+│   ├── gameBootBundle.js
+│   ├── main.js
+│   ├── styles/
+│   │   ├── hudSyncBadge.css
+│   │   ├── playerAdvisorGuide.css
+│   │   └── gameSettings.css
+│   └── systems/
+│       ├── soundEngine.js
+│       ├── gameSettings.js
+│       ├── playerAdvisorGuide.js
+│       ├── runtimeKillSwitches.js
+│       ├── securityGuards.js
+│       ├── economyRpcClient.js
+│       ├── deadLetterQueue.js
+│       ├── offlineReconciler.js
+│       ├── reconnectSyncCoordinator.js
+│       ├── reconnectBackoffRetry.js
+│       └── hudSyncBadge.js
+├── supabase/
+│   ├── migrations/economy_idempotency.sql
+│   └── staging_dry_run.sql
+└── tests/
+
+2. package.json
+{
+  "name": "myanmar-life-sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "npx serve ."
+  }
+}
+
+3. မှတ်ချက်
+- ဒါက backup/draft သိမ်းဖို့သာ ဖြစ်တယ်။
+- နောက်ပိုင်း run/test လုပ်ချင်ရင် ဖိုင်တစ်ခုချင်းစီကို code editor ထဲ ခွဲထည့်ရမည်
